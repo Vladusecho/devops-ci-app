@@ -11,7 +11,8 @@
     tag: "{{ app_tag }}"
     source: pull
     state: present
-    platform: linux/amd64
+    pull:
+      platform: linux/amd64
 
 - name: Run application container
   community.docker.docker_container:
